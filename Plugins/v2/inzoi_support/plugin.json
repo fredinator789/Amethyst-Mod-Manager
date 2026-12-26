@@ -1,0 +1,14 @@
+{
+  "api_version": 1,
+  "id": "inzoi_support",
+  "name": "inZOI Support",
+  "description": "Adds inZOI as a game: ModKit and Lua script mods go to Documents/inZOI/Mods in the Proton prefix, classic pak mods to Content/Paks/~mods.",
+  "version": "1.0.0",
+  "author": "Fredinator",
+  "min_manager_version": "2.6.6",
+  "entrypoint": "main.py",
+  "methods": [],
+  "show_in_menu": false,
+  "game_handlers": ["games/inzoi.py"],
+  "icon_overrides": {"games/inzoi.png": "icons/inzoi.png"}
+}
